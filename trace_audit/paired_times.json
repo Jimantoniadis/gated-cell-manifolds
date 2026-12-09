@@ -1,0 +1,3415 @@
+{
+  "schema": "anonymized_trace500_final_stage2_paired_timing_v1",
+  "units": {
+    "time": "seconds",
+    "token_counts": "tokenizer tokens"
+  },
+  "timing_boundary": "Monotonic elapsed seconds per response inside the generation function. Prompt rendering and tokenization precede the interval. Converting generated token IDs to text is included.",
+  "cohorts": {
+    "T1": "First 100 official C-STANCE test roster rows",
+    "T2": "Next 100 official FOMC test roster rows",
+    "pooled": "All 200 matched prompts"
+  },
+  "rows": [
+    {
+      "id": "T1-001",
+      "task": "T1",
+      "prompt_tokens": 188,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.470219066017307,
+        "lora": 2.052185392996762
+      }
+    },
+    {
+      "id": "T1-002",
+      "task": "T1",
+      "prompt_tokens": 92,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.261195945960935,
+        "lora": 2.002213878004113
+      }
+    },
+    {
+      "id": "T1-003",
+      "task": "T1",
+      "prompt_tokens": 103,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.356831793033052,
+        "lora": 2.004211719002342
+      }
+    },
+    {
+      "id": "T1-004",
+      "task": "T1",
+      "prompt_tokens": 132,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.103446380002424,
+        "lora": 2.0382405609998386
+      }
+    },
+    {
+      "id": "T1-005",
+      "task": "T1",
+      "prompt_tokens": 124,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.605733432050329,
+        "lora": 2.149027028004639
+      }
+    },
+    {
+      "id": "T1-006",
+      "task": "T1",
+      "prompt_tokens": 130,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.842329362989403,
+        "lora": 2.51088217398501
+      }
+    },
+    {
+      "id": "T1-007",
+      "task": "T1",
+      "prompt_tokens": 144,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.93747375201201,
+        "lora": 1.96133655399899
+      }
+    },
+    {
+      "id": "T1-008",
+      "task": "T1",
+      "prompt_tokens": 137,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.61806817195611,
+        "lora": 1.911908505979227
+      }
+    },
+    {
+      "id": "T1-009",
+      "task": "T1",
+      "prompt_tokens": 113,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.314184702001512,
+        "lora": 2.0037924939824734
+      }
+    },
+    {
+      "id": "T1-010",
+      "task": "T1",
+      "prompt_tokens": 160,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.05371374997776,
+        "lora": 2.531901807000395
+      }
+    },
+    {
+      "id": "T1-011",
+      "task": "T1",
+      "prompt_tokens": 98,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.085218783991877,
+        "lora": 2.5721118669898715
+      }
+    },
+    {
+      "id": "T1-012",
+      "task": "T1",
+      "prompt_tokens": 178,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.61499253695365,
+        "lora": 2.6419252720079385
+      }
+    },
+    {
+      "id": "T1-013",
+      "task": "T1",
+      "prompt_tokens": 110,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.6047239350155,
+        "lora": 1.9377566490147728
+      }
+    },
+    {
+      "id": "T1-014",
+      "task": "T1",
+      "prompt_tokens": 102,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.433166385977529,
+        "lora": 1.992723608011147
+      }
+    },
+    {
+      "id": "T1-015",
+      "task": "T1",
+      "prompt_tokens": 88,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.920569611014798,
+        "lora": 1.9794242630014196
+      }
+    },
+    {
+      "id": "T1-016",
+      "task": "T1",
+      "prompt_tokens": 107,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.364130305999424,
+        "lora": 1.9803984840109479
+      }
+    },
+    {
+      "id": "T1-017",
+      "task": "T1",
+      "prompt_tokens": 83,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.370838126982562,
+        "lora": 1.9994452570099384
+      }
+    },
+    {
+      "id": "T1-018",
+      "task": "T1",
+      "prompt_tokens": 162,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.892551380035002,
+        "lora": 2.1260503550001886
+      }
+    },
+    {
+      "id": "T1-019",
+      "task": "T1",
+      "prompt_tokens": 152,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.861174589022994,
+        "lora": 2.015137064998271
+      }
+    },
+    {
+      "id": "T1-020",
+      "task": "T1",
+      "prompt_tokens": 93,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.177581769006792,
+        "lora": 1.996903644001577
+      }
+    },
+    {
+      "id": "T1-021",
+      "task": "T1",
+      "prompt_tokens": 147,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.544328054005746,
+        "lora": 2.0400537950044964
+      }
+    },
+    {
+      "id": "T1-022",
+      "task": "T1",
+      "prompt_tokens": 107,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.366989683010615,
+        "lora": 1.941567127010785
+      }
+    },
+    {
+      "id": "T1-023",
+      "task": "T1",
+      "prompt_tokens": 110,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.582409600028768,
+        "lora": 1.9321778799931053
+      }
+    },
+    {
+      "id": "T1-024",
+      "task": "T1",
+      "prompt_tokens": 138,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 7.0295988820143975,
+        "lora": 2.172799602005398
+      }
+    },
+    {
+      "id": "T1-025",
+      "task": "T1",
+      "prompt_tokens": 135,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.962886777007952,
+        "lora": 2.071274451998761
+      }
+    },
+    {
+      "id": "T1-026",
+      "task": "T1",
+      "prompt_tokens": 101,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.756063595006708,
+        "lora": 2.006058936996851
+      }
+    },
+    {
+      "id": "T1-027",
+      "task": "T1",
+      "prompt_tokens": 111,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 7.184330045012757,
+        "lora": 2.001732617005473
+      }
+    },
+    {
+      "id": "T1-028",
+      "task": "T1",
+      "prompt_tokens": 92,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.346929710009135,
+        "lora": 2.053515059000347
+      }
+    },
+    {
+      "id": "T1-029",
+      "task": "T1",
+      "prompt_tokens": 178,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 8.083235343976412,
+        "lora": 2.495854948007036
+      }
+    },
+    {
+      "id": "T1-030",
+      "task": "T1",
+      "prompt_tokens": 134,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 7.1311681239749305,
+        "lora": 2.4646585780137684
+      }
+    },
+    {
+      "id": "T1-031",
+      "task": "T1",
+      "prompt_tokens": 137,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 7.253241970029194,
+        "lora": 2.5056702439906076
+      }
+    },
+    {
+      "id": "T1-032",
+      "task": "T1",
+      "prompt_tokens": 171,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.937670040992089,
+        "lora": 2.674675242975354
+      }
+    },
+    {
+      "id": "T1-033",
+      "task": "T1",
+      "prompt_tokens": 125,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.934480769967195,
+        "lora": 2.410893527994631
+      }
+    },
+    {
+      "id": "T1-034",
+      "task": "T1",
+      "prompt_tokens": 98,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.7105051119579,
+        "lora": 2.395003593992442
+      }
+    },
+    {
+      "id": "T1-035",
+      "task": "T1",
+      "prompt_tokens": 115,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 7.749599244038109,
+        "lora": 1.9284530589939095
+      }
+    },
+    {
+      "id": "T1-036",
+      "task": "T1",
+      "prompt_tokens": 133,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 8.593051611969713,
+        "lora": 2.0120314059895463
+      }
+    },
+    {
+      "id": "T1-037",
+      "task": "T1",
+      "prompt_tokens": 99,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.819018742011394,
+        "lora": 1.994079521013191
+      }
+    },
+    {
+      "id": "T1-038",
+      "task": "T1",
+      "prompt_tokens": 160,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.736543028964661,
+        "lora": 2.039594024012331
+      }
+    },
+    {
+      "id": "T1-039",
+      "task": "T1",
+      "prompt_tokens": 99,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.544633106037509,
+        "lora": 2.0852172299928498
+      }
+    },
+    {
+      "id": "T1-040",
+      "task": "T1",
+      "prompt_tokens": 101,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.28708987403661,
+        "lora": 2.0283747199864592
+      }
+    },
+    {
+      "id": "T1-041",
+      "task": "T1",
+      "prompt_tokens": 140,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 6.806425610964652,
+        "lora": 2.1205553819891065
+      }
+    },
+    {
+      "id": "T1-042",
+      "task": "T1",
+      "prompt_tokens": 117,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 7.478350198012777,
+        "lora": 2.048965334019158
+      }
+    },
+    {
+      "id": "T1-043",
+      "task": "T1",
+      "prompt_tokens": 109,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 8.469068536011036,
+        "lora": 2.1705500929965638
+      }
+    },
+    {
+      "id": "T1-044",
+      "task": "T1",
+      "prompt_tokens": 97,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.659225509967655,
+        "lora": 2.046563865005737
+      }
+    },
+    {
+      "id": "T1-045",
+      "task": "T1",
+      "prompt_tokens": 84,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.086433629970998,
+        "lora": 1.983400683006039
+      }
+    },
+    {
+      "id": "T1-046",
+      "task": "T1",
+      "prompt_tokens": 109,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.132511084026191,
+        "lora": 1.971669121994637
+      }
+    },
+    {
+      "id": "T1-047",
+      "task": "T1",
+      "prompt_tokens": 117,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.629899269028101,
+        "lora": 2.0321490170026664
+      }
+    },
+    {
+      "id": "T1-048",
+      "task": "T1",
+      "prompt_tokens": 116,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.727314722025767,
+        "lora": 2.0578880129905883
+      }
+    },
+    {
+      "id": "T1-049",
+      "task": "T1",
+      "prompt_tokens": 93,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.664153356046882,
+        "lora": 1.985996121977223
+      }
+    },
+    {
+      "id": "T1-050",
+      "task": "T1",
+      "prompt_tokens": 128,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.518567841034383,
+        "lora": 1.994372065004427
+      }
+    },
+    {
+      "id": "T1-051",
+      "task": "T1",
+      "prompt_tokens": 127,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.124494504998438,
+        "lora": 2.0239366330206394
+      }
+    },
+    {
+      "id": "T1-052",
+      "task": "T1",
+      "prompt_tokens": 141,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.170599116012454,
+        "lora": 2.0665555790183134
+      }
+    },
+    {
+      "id": "T1-053",
+      "task": "T1",
+      "prompt_tokens": 102,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.235201726958621,
+        "lora": 2.0252395760035142
+      }
+    },
+    {
+      "id": "T1-054",
+      "task": "T1",
+      "prompt_tokens": 152,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.62260870001046,
+        "lora": 1.9605120490014087
+      }
+    },
+    {
+      "id": "T1-055",
+      "task": "T1",
+      "prompt_tokens": 116,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.364843512012158,
+        "lora": 2.1259071349923033
+      }
+    },
+    {
+      "id": "T1-056",
+      "task": "T1",
+      "prompt_tokens": 116,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.233557806990575,
+        "lora": 1.9976205910206772
+      }
+    },
+    {
+      "id": "T1-057",
+      "task": "T1",
+      "prompt_tokens": 150,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.255552730988711,
+        "lora": 2.1744340040022507
+      }
+    },
+    {
+      "id": "T1-058",
+      "task": "T1",
+      "prompt_tokens": 102,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.949643898988143,
+        "lora": 2.033383528003469
+      }
+    },
+    {
+      "id": "T1-059",
+      "task": "T1",
+      "prompt_tokens": 115,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.155868456989992,
+        "lora": 1.949694955983432
+      }
+    },
+    {
+      "id": "T1-060",
+      "task": "T1",
+      "prompt_tokens": 81,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.608308684022631,
+        "lora": 2.1868800340162124
+      }
+    },
+    {
+      "id": "T1-061",
+      "task": "T1",
+      "prompt_tokens": 101,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.534667875966989,
+        "lora": 1.982636034983443
+      }
+    },
+    {
+      "id": "T1-062",
+      "task": "T1",
+      "prompt_tokens": 163,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.15342819900252,
+        "lora": 1.8932083920226432
+      }
+    },
+    {
+      "id": "T1-063",
+      "task": "T1",
+      "prompt_tokens": 93,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.971298910968471,
+        "lora": 1.9165844920207746
+      }
+    },
+    {
+      "id": "T1-064",
+      "task": "T1",
+      "prompt_tokens": 182,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.767563592002261,
+        "lora": 2.063714839023305
+      }
+    },
+    {
+      "id": "T1-065",
+      "task": "T1",
+      "prompt_tokens": 108,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.103616238979157,
+        "lora": 2.027697971003363
+      }
+    },
+    {
+      "id": "T1-066",
+      "task": "T1",
+      "prompt_tokens": 104,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.025810358987655,
+        "lora": 2.0033901350107044
+      }
+    },
+    {
+      "id": "T1-067",
+      "task": "T1",
+      "prompt_tokens": 105,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.570002908003516,
+        "lora": 1.9337152840162162
+      }
+    },
+    {
+      "id": "T1-068",
+      "task": "T1",
+      "prompt_tokens": 142,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.357366506999824,
+        "lora": 1.9545098780072294
+      }
+    },
+    {
+      "id": "T1-069",
+      "task": "T1",
+      "prompt_tokens": 114,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.120385302987415,
+        "lora": 1.9669243299867958
+      }
+    },
+    {
+      "id": "T1-070",
+      "task": "T1",
+      "prompt_tokens": 174,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.795540044025984,
+        "lora": 1.9980730859970208
+      }
+    },
+    {
+      "id": "T1-071",
+      "task": "T1",
+      "prompt_tokens": 139,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.554367770033423,
+        "lora": 2.0039557649870403
+      }
+    },
+    {
+      "id": "T1-072",
+      "task": "T1",
+      "prompt_tokens": 110,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.806760734005366,
+        "lora": 2.0307663929997943
+      }
+    },
+    {
+      "id": "T1-073",
+      "task": "T1",
+      "prompt_tokens": 164,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.74462276196573,
+        "lora": 1.9857868590042926
+      }
+    },
+    {
+      "id": "T1-074",
+      "task": "T1",
+      "prompt_tokens": 103,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.766573579981923,
+        "lora": 1.949265119008487
+      }
+    },
+    {
+      "id": "T1-075",
+      "task": "T1",
+      "prompt_tokens": 152,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.250119158998132,
+        "lora": 1.9730340240057558
+      }
+    },
+    {
+      "id": "T1-076",
+      "task": "T1",
+      "prompt_tokens": 180,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.09927482396597,
+        "lora": 2.1703757859941106
+      }
+    },
+    {
+      "id": "T1-077",
+      "task": "T1",
+      "prompt_tokens": 93,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.316436450986657,
+        "lora": 2.2438025700103026
+      }
+    },
+    {
+      "id": "T1-078",
+      "task": "T1",
+      "prompt_tokens": 145,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.027577134955209,
+        "lora": 2.020787626999663
+      }
+    },
+    {
+      "id": "T1-079",
+      "task": "T1",
+      "prompt_tokens": 127,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.645110158016905,
+        "lora": 2.0460489809920546
+      }
+    },
+    {
+      "id": "T1-080",
+      "task": "T1",
+      "prompt_tokens": 147,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.488721714995336,
+        "lora": 1.9885999390098732
+      }
+    },
+    {
+      "id": "T1-081",
+      "task": "T1",
+      "prompt_tokens": 144,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.550800179014914,
+        "lora": 1.964712665998377
+      }
+    },
+    {
+      "id": "T1-082",
+      "task": "T1",
+      "prompt_tokens": 125,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.420732664992101,
+        "lora": 1.9721053589892108
+      }
+    },
+    {
+      "id": "T1-083",
+      "task": "T1",
+      "prompt_tokens": 116,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.65935646998696,
+        "lora": 1.9895782289968338
+      }
+    },
+    {
+      "id": "T1-084",
+      "task": "T1",
+      "prompt_tokens": 124,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.984489543014206,
+        "lora": 1.9635469730128534
+      }
+    },
+    {
+      "id": "T1-085",
+      "task": "T1",
+      "prompt_tokens": 102,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.758012342033908,
+        "lora": 2.1385897400032263
+      }
+    },
+    {
+      "id": "T1-086",
+      "task": "T1",
+      "prompt_tokens": 159,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.776201669999864,
+        "lora": 2.332072386983782
+      }
+    },
+    {
+      "id": "T1-087",
+      "task": "T1",
+      "prompt_tokens": 92,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.776856178999878,
+        "lora": 2.113365461002104
+      }
+    },
+    {
+      "id": "T1-088",
+      "task": "T1",
+      "prompt_tokens": 156,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.654976445017383,
+        "lora": 2.008328807016369
+      }
+    },
+    {
+      "id": "T1-089",
+      "task": "T1",
+      "prompt_tokens": 141,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.765030790993478,
+        "lora": 2.1498549780226313
+      }
+    },
+    {
+      "id": "T1-090",
+      "task": "T1",
+      "prompt_tokens": 107,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.362768526014406,
+        "lora": 2.157834442012245
+      }
+    },
+    {
+      "id": "T1-091",
+      "task": "T1",
+      "prompt_tokens": 173,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.660011456988286,
+        "lora": 2.601232079003239
+      }
+    },
+    {
+      "id": "T1-092",
+      "task": "T1",
+      "prompt_tokens": 107,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.952916392998304,
+        "lora": 2.0002703100035433
+      }
+    },
+    {
+      "id": "T1-093",
+      "task": "T1",
+      "prompt_tokens": 87,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.704539598023985,
+        "lora": 1.8740726000105496
+      }
+    },
+    {
+      "id": "T1-094",
+      "task": "T1",
+      "prompt_tokens": 165,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.693884932959918,
+        "lora": 1.9315265260229353
+      }
+    },
+    {
+      "id": "T1-095",
+      "task": "T1",
+      "prompt_tokens": 117,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.418732586025726,
+        "lora": 2.0778355069924146
+      }
+    },
+    {
+      "id": "T1-096",
+      "task": "T1",
+      "prompt_tokens": 114,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.405422853014898,
+        "lora": 2.0482994790072553
+      }
+    },
+    {
+      "id": "T1-097",
+      "task": "T1",
+      "prompt_tokens": 177,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.028649222978856,
+        "lora": 2.122213679976994
+      }
+    },
+    {
+      "id": "T1-098",
+      "task": "T1",
+      "prompt_tokens": 105,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.145236660027876,
+        "lora": 1.997381885012146
+      }
+    },
+    {
+      "id": "T1-099",
+      "task": "T1",
+      "prompt_tokens": 98,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.920224533998407,
+        "lora": 1.8810570280184038
+      }
+    },
+    {
+      "id": "T1-100",
+      "task": "T1",
+      "prompt_tokens": 96,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.934438232972752,
+        "lora": 1.9505072249739897
+      }
+    },
+    {
+      "id": "T2-001",
+      "task": "T2",
+      "prompt_tokens": 127,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.319215777039062,
+        "lora": 2.101777025993215
+      }
+    },
+    {
+      "id": "T2-002",
+      "task": "T2",
+      "prompt_tokens": 93,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.980360370012932,
+        "lora": 2.1484136389917694
+      }
+    },
+    {
+      "id": "T2-003",
+      "task": "T2",
+      "prompt_tokens": 72,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.63137448800262,
+        "lora": 2.0547645679907873
+      }
+    },
+    {
+      "id": "T2-004",
+      "task": "T2",
+      "prompt_tokens": 68,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.424609704990871,
+        "lora": 2.174990434985375
+      }
+    },
+    {
+      "id": "T2-005",
+      "task": "T2",
+      "prompt_tokens": 83,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.434404886967968,
+        "lora": 2.182947157009039
+      }
+    },
+    {
+      "id": "T2-006",
+      "task": "T2",
+      "prompt_tokens": 104,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.997063282993622,
+        "lora": 2.0391589300124906
+      }
+    },
+    {
+      "id": "T2-007",
+      "task": "T2",
+      "prompt_tokens": 75,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.778252616000827,
+        "lora": 2.167623402987374
+      }
+    },
+    {
+      "id": "T2-008",
+      "task": "T2",
+      "prompt_tokens": 95,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.426737923000474,
+        "lora": 2.0766042370232753
+      }
+    },
+    {
+      "id": "T2-009",
+      "task": "T2",
+      "prompt_tokens": 75,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.554362323018722,
+        "lora": 2.06255831499584
+      }
+    },
+    {
+      "id": "T2-010",
+      "task": "T2",
+      "prompt_tokens": 102,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.460131320985965,
+        "lora": 1.9301735009939875
+      }
+    },
+    {
+      "id": "T2-011",
+      "task": "T2",
+      "prompt_tokens": 92,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.817707100010011,
+        "lora": 1.923223871999653
+      }
+    },
+    {
+      "id": "T2-012",
+      "task": "T2",
+      "prompt_tokens": 87,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.574728762963787,
+        "lora": 1.979294499993557
+      }
+    },
+    {
+      "id": "T2-013",
+      "task": "T2",
+      "prompt_tokens": 95,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.395377757027745,
+        "lora": 1.9659490610065404
+      }
+    },
+    {
+      "id": "T2-014",
+      "task": "T2",
+      "prompt_tokens": 92,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.347693899995647,
+        "lora": 2.5416175099962857
+      }
+    },
+    {
+      "id": "T2-015",
+      "task": "T2",
+      "prompt_tokens": 146,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.30887096299557,
+        "lora": 2.6465027880039997
+      }
+    },
+    {
+      "id": "T2-016",
+      "task": "T2",
+      "prompt_tokens": 91,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.130500211031176,
+        "lora": 2.567849244980607
+      }
+    },
+    {
+      "id": "T2-017",
+      "task": "T2",
+      "prompt_tokens": 96,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.573899191978853,
+        "lora": 2.513352866983041
+      }
+    },
+    {
+      "id": "T2-018",
+      "task": "T2",
+      "prompt_tokens": 74,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.596658977970947,
+        "lora": 2.028892314003315
+      }
+    },
+    {
+      "id": "T2-019",
+      "task": "T2",
+      "prompt_tokens": 79,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.885447423963342,
+        "lora": 2.0157641709956806
+      }
+    },
+    {
+      "id": "T2-020",
+      "task": "T2",
+      "prompt_tokens": 94,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.84088084002724,
+        "lora": 1.8832128049980383
+      }
+    },
+    {
+      "id": "T2-021",
+      "task": "T2",
+      "prompt_tokens": 78,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.603536493959837,
+        "lora": 1.898291532008443
+      }
+    },
+    {
+      "id": "T2-022",
+      "task": "T2",
+      "prompt_tokens": 92,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.526074333989527,
+        "lora": 1.9371165840129834
+      }
+    },
+    {
+      "id": "T2-023",
+      "task": "T2",
+      "prompt_tokens": 106,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.13333566300571,
+        "lora": 1.9728960419888608
+      }
+    },
+    {
+      "id": "T2-024",
+      "task": "T2",
+      "prompt_tokens": 93,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.541930521954782,
+        "lora": 2.0838023030082695
+      }
+    },
+    {
+      "id": "T2-025",
+      "task": "T2",
+      "prompt_tokens": 83,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 8.92432978702709,
+        "lora": 1.9131222100113519
+      }
+    },
+    {
+      "id": "T2-026",
+      "task": "T2",
+      "prompt_tokens": 90,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.928123179997783,
+        "lora": 1.9342855169961695
+      }
+    },
+    {
+      "id": "T2-027",
+      "task": "T2",
+      "prompt_tokens": 62,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.186854118015617,
+        "lora": 1.8849980199884158
+      }
+    },
+    {
+      "id": "T2-028",
+      "task": "T2",
+      "prompt_tokens": 101,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.434903262997977,
+        "lora": 1.983219365007244
+      }
+    },
+    {
+      "id": "T2-029",
+      "task": "T2",
+      "prompt_tokens": 78,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.44185478601139,
+        "lora": 2.0813001280184835
+      }
+    },
+    {
+      "id": "T2-030",
+      "task": "T2",
+      "prompt_tokens": 82,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.134420650021639,
+        "lora": 2.015407610015245
+      }
+    },
+    {
+      "id": "T2-031",
+      "task": "T2",
+      "prompt_tokens": 106,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.309107940003742,
+        "lora": 1.9787724749767222
+      }
+    },
+    {
+      "id": "T2-032",
+      "task": "T2",
+      "prompt_tokens": 105,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.036653831019066,
+        "lora": 2.0287321509968024
+      }
+    },
+    {
+      "id": "T2-033",
+      "task": "T2",
+      "prompt_tokens": 80,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.107400147011504,
+        "lora": 2.127573974983534
+      }
+    },
+    {
+      "id": "T2-034",
+      "task": "T2",
+      "prompt_tokens": 78,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.405107930011582,
+        "lora": 2.041767147020437
+      }
+    },
+    {
+      "id": "T2-035",
+      "task": "T2",
+      "prompt_tokens": 84,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.773774121014867,
+        "lora": 1.982846906001214
+      }
+    },
+    {
+      "id": "T2-036",
+      "task": "T2",
+      "prompt_tokens": 84,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.54261442401912,
+        "lora": 2.047456214990234
+      }
+    },
+    {
+      "id": "T2-037",
+      "task": "T2",
+      "prompt_tokens": 109,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.803528680989984,
+        "lora": 2.048974550998537
+      }
+    },
+    {
+      "id": "T2-038",
+      "task": "T2",
+      "prompt_tokens": 122,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.838125740003306,
+        "lora": 2.0671989770198707
+      }
+    },
+    {
+      "id": "T2-039",
+      "task": "T2",
+      "prompt_tokens": 104,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.201270063000266,
+        "lora": 2.048460474004969
+      }
+    },
+    {
+      "id": "T2-040",
+      "task": "T2",
+      "prompt_tokens": 81,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.892576966027264,
+        "lora": 2.0036083979939576
+      }
+    },
+    {
+      "id": "T2-041",
+      "task": "T2",
+      "prompt_tokens": 96,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.105201400001533,
+        "lora": 1.971829660993535
+      }
+    },
+    {
+      "id": "T2-042",
+      "task": "T2",
+      "prompt_tokens": 72,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.025377867976204,
+        "lora": 2.00981643400155
+      }
+    },
+    {
+      "id": "T2-043",
+      "task": "T2",
+      "prompt_tokens": 84,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.669189951964654,
+        "lora": 2.004403620987432
+      }
+    },
+    {
+      "id": "T2-044",
+      "task": "T2",
+      "prompt_tokens": 64,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.575618188013323,
+        "lora": 1.9797786769922823
+      }
+    },
+    {
+      "id": "T2-045",
+      "task": "T2",
+      "prompt_tokens": 67,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.280098802002613,
+        "lora": 1.9977714460110292
+      }
+    },
+    {
+      "id": "T2-046",
+      "task": "T2",
+      "prompt_tokens": 93,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.157217697997112,
+        "lora": 1.956740155001171
+      }
+    },
+    {
+      "id": "T2-047",
+      "task": "T2",
+      "prompt_tokens": 111,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.421759821998421,
+        "lora": 1.962191428989172
+      }
+    },
+    {
+      "id": "T2-048",
+      "task": "T2",
+      "prompt_tokens": 66,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.075094957952388,
+        "lora": 1.9077340039948467
+      }
+    },
+    {
+      "id": "T2-049",
+      "task": "T2",
+      "prompt_tokens": 91,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.178336692973971,
+        "lora": 1.969414648017846
+      }
+    },
+    {
+      "id": "T2-050",
+      "task": "T2",
+      "prompt_tokens": 111,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.662347753997892,
+        "lora": 2.085349611006677
+      }
+    },
+    {
+      "id": "T2-051",
+      "task": "T2",
+      "prompt_tokens": 100,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.383492294989992,
+        "lora": 2.0244869159942027
+      }
+    },
+    {
+      "id": "T2-052",
+      "task": "T2",
+      "prompt_tokens": 121,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.879941832041368,
+        "lora": 1.9466995559923816
+      }
+    },
+    {
+      "id": "T2-053",
+      "task": "T2",
+      "prompt_tokens": 78,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.204799705999903,
+        "lora": 1.8801361449877732
+      }
+    },
+    {
+      "id": "T2-054",
+      "task": "T2",
+      "prompt_tokens": 94,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.81783442402957,
+        "lora": 1.9324209200276528
+      }
+    },
+    {
+      "id": "T2-055",
+      "task": "T2",
+      "prompt_tokens": 90,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.237792714964598,
+        "lora": 1.9103302619769238
+      }
+    },
+    {
+      "id": "T2-056",
+      "task": "T2",
+      "prompt_tokens": 70,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.964882502041291,
+        "lora": 1.9081720630056225
+      }
+    },
+    {
+      "id": "T2-057",
+      "task": "T2",
+      "prompt_tokens": 71,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.716316492995247,
+        "lora": 1.9411298669874668
+      }
+    },
+    {
+      "id": "T2-058",
+      "task": "T2",
+      "prompt_tokens": 88,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.38604666898027,
+        "lora": 1.972802345000673
+      }
+    },
+    {
+      "id": "T2-059",
+      "task": "T2",
+      "prompt_tokens": 93,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.094053022970911,
+        "lora": 1.8972814159933478
+      }
+    },
+    {
+      "id": "T2-060",
+      "task": "T2",
+      "prompt_tokens": 94,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.676872946030926,
+        "lora": 1.8885745290026534
+      }
+    },
+    {
+      "id": "T2-061",
+      "task": "T2",
+      "prompt_tokens": 67,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.33487822097959,
+        "lora": 1.9029211770102847
+      }
+    },
+    {
+      "id": "T2-062",
+      "task": "T2",
+      "prompt_tokens": 99,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.70181458897423,
+        "lora": 1.9374543289886788
+      }
+    },
+    {
+      "id": "T2-063",
+      "task": "T2",
+      "prompt_tokens": 104,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.635616929968819,
+        "lora": 1.9224990290240385
+      }
+    },
+    {
+      "id": "T2-064",
+      "task": "T2",
+      "prompt_tokens": 109,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.758841075003147,
+        "lora": 2.028448836004827
+      }
+    },
+    {
+      "id": "T2-065",
+      "task": "T2",
+      "prompt_tokens": 102,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.961552391992882,
+        "lora": 2.0739854379789904
+      }
+    },
+    {
+      "id": "T2-066",
+      "task": "T2",
+      "prompt_tokens": 61,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 8.942021430004388,
+        "lora": 2.0872679599851836
+      }
+    },
+    {
+      "id": "T2-067",
+      "task": "T2",
+      "prompt_tokens": 91,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.627170911000576,
+        "lora": 2.167984889005311
+      }
+    },
+    {
+      "id": "T2-068",
+      "task": "T2",
+      "prompt_tokens": 95,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.836880146001931,
+        "lora": 2.05498871699092
+      }
+    },
+    {
+      "id": "T2-069",
+      "task": "T2",
+      "prompt_tokens": 88,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.210103794990573,
+        "lora": 2.0210019309888594
+      }
+    },
+    {
+      "id": "T2-070",
+      "task": "T2",
+      "prompt_tokens": 86,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.131994000985287,
+        "lora": 2.035260502016172
+      }
+    },
+    {
+      "id": "T2-071",
+      "task": "T2",
+      "prompt_tokens": 92,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.530772026977502,
+        "lora": 2.0153360179974698
+      }
+    },
+    {
+      "id": "T2-072",
+      "task": "T2",
+      "prompt_tokens": 103,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.165298120991793,
+        "lora": 2.038635056989733
+      }
+    },
+    {
+      "id": "T2-073",
+      "task": "T2",
+      "prompt_tokens": 83,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.276929463958368,
+        "lora": 2.0387732430244796
+      }
+    },
+    {
+      "id": "T2-074",
+      "task": "T2",
+      "prompt_tokens": 90,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.53288629394956,
+        "lora": 2.0247582489973865
+      }
+    },
+    {
+      "id": "T2-075",
+      "task": "T2",
+      "prompt_tokens": 105,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.711026926001068,
+        "lora": 2.063244510005461
+      }
+    },
+    {
+      "id": "T2-076",
+      "task": "T2",
+      "prompt_tokens": 76,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.763913677015807,
+        "lora": 2.0875744730001315
+      }
+    },
+    {
+      "id": "T2-077",
+      "task": "T2",
+      "prompt_tokens": 87,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.458454587031156,
+        "lora": 2.029353090998484
+      }
+    },
+    {
+      "id": "T2-078",
+      "task": "T2",
+      "prompt_tokens": 70,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.379791394982021,
+        "lora": 2.0443362380028702
+      }
+    },
+    {
+      "id": "T2-079",
+      "task": "T2",
+      "prompt_tokens": 91,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.445904537977185,
+        "lora": 2.042250514990883
+      }
+    },
+    {
+      "id": "T2-080",
+      "task": "T2",
+      "prompt_tokens": 122,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.800777134019881,
+        "lora": 1.9681957080028951
+      }
+    },
+    {
+      "id": "T2-081",
+      "task": "T2",
+      "prompt_tokens": 83,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.64247099700151,
+        "lora": 1.8975464959803503
+      }
+    },
+    {
+      "id": "T2-082",
+      "task": "T2",
+      "prompt_tokens": 81,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.566956102964468,
+        "lora": 2.2357078600034583
+      }
+    },
+    {
+      "id": "T2-083",
+      "task": "T2",
+      "prompt_tokens": 84,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.115571182046551,
+        "lora": 2.463314619992161
+      }
+    },
+    {
+      "id": "T2-084",
+      "task": "T2",
+      "prompt_tokens": 137,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 11.268957973981742,
+        "lora": 1.9858091289934237
+      }
+    },
+    {
+      "id": "T2-085",
+      "task": "T2",
+      "prompt_tokens": 75,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.314407130994368,
+        "lora": 1.8759201189968735
+      }
+    },
+    {
+      "id": "T2-086",
+      "task": "T2",
+      "prompt_tokens": 74,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.158402926987037,
+        "lora": 2.008562969014747
+      }
+    },
+    {
+      "id": "T2-087",
+      "task": "T2",
+      "prompt_tokens": 98,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.615054850990418,
+        "lora": 2.159567492984934
+      }
+    },
+    {
+      "id": "T2-088",
+      "task": "T2",
+      "prompt_tokens": 94,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.203187407983933,
+        "lora": 2.1302495860145427
+      }
+    },
+    {
+      "id": "T2-089",
+      "task": "T2",
+      "prompt_tokens": 84,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.977683253004216,
+        "lora": 2.1797363130026497
+      }
+    },
+    {
+      "id": "T2-090",
+      "task": "T2",
+      "prompt_tokens": 107,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.631101722014137,
+        "lora": 2.2203199779905844
+      }
+    },
+    {
+      "id": "T2-091",
+      "task": "T2",
+      "prompt_tokens": 110,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.028807564987801,
+        "lora": 2.180329527996946
+      }
+    },
+    {
+      "id": "T2-092",
+      "task": "T2",
+      "prompt_tokens": 88,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.124698895961046,
+        "lora": 2.3523509470105637
+      }
+    },
+    {
+      "id": "T2-093",
+      "task": "T2",
+      "prompt_tokens": 91,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.210373947978951,
+        "lora": 2.3851857559930068
+      }
+    },
+    {
+      "id": "T2-094",
+      "task": "T2",
+      "prompt_tokens": 114,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.633452605979983,
+        "lora": 2.3643409149954095
+      }
+    },
+    {
+      "id": "T2-095",
+      "task": "T2",
+      "prompt_tokens": 67,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.618548797036055,
+        "lora": 2.0346164559887256
+      }
+    },
+    {
+      "id": "T2-096",
+      "task": "T2",
+      "prompt_tokens": 98,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.309607792005409,
+        "lora": 2.197065554006258
+      }
+    },
+    {
+      "id": "T2-097",
+      "task": "T2",
+      "prompt_tokens": 81,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.410622037015855,
+        "lora": 2.2912471079907846
+      }
+    },
+    {
+      "id": "T2-098",
+      "task": "T2",
+      "prompt_tokens": 86,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.808338420989458,
+        "lora": 2.0688226660131477
+      }
+    },
+    {
+      "id": "T2-099",
+      "task": "T2",
+      "prompt_tokens": 82,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 9.655128928017803,
+        "lora": 2.0624758480116725
+      }
+    },
+    {
+      "id": "T2-100",
+      "task": "T2",
+      "prompt_tokens": 86,
+      "generated_tokens": {
+        "gcm": 2,
+        "lora": 2
+      },
+      "reached_eos": {
+        "gcm": true,
+        "lora": true
+      },
+      "seconds": {
+        "gcm": 10.091718486975878,
+        "lora": 2.058254260016838
+      }
+    }
+  ]
+}
